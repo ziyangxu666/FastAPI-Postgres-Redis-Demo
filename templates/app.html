@@ -1,0 +1,42 @@
+<!doctype html><meta charset="utf-8">
+<title>Mini Admin</title>
+<style>
+  body{font:14px system-ui;margin:24px;line-height:1.4}
+  input,button{padding:8px;margin:4px 8px 12px 0}
+  fieldset{margin-bottom:18px}
+  code{background:#f6f6f6;padding:2px 4px;border-radius:4px}
+  #out{white-space:pre-wrap;background:#f8fafc;border:1px solid #eee;padding:12px;border-radius:8px}
+</style>
+
+<h2>Auth & User Demo</h2>
+
+<fieldset>
+  <legend>Signup</legend>
+  <input id="su" placeholder="username">
+  <input id="sp" type="password" placeholder="password">
+  <button id="btn-signup">POST /user/signup</button>
+</fieldset>
+
+<fieldset>
+  <legend>Login / Status / Logout</legend>
+  <input id="lu" placeholder="username">
+  <input id="lp" type="password" placeholder="password">
+  <button id="btn-login">POST /user/login</button>
+  <button id="btn-me">GET /user/login_status</button>
+  <button id="btn-logout">POST /user/logout</button>
+  <div>当前 csrf: <code id="csrf-val">(未登录)</code></div>
+</fieldset>
+
+<fieldset>
+  <legend>Modify / Delete User</legend>
+  <input id="uid" placeholder="user_id (目标)">
+  <input id="newname" placeholder="new username">
+  <input id="newpass" type="password" placeholder="new password">
+  <button id="btn-patch">PATCH /user/{id}</button>
+  <button id="btn-del">DELETE /user/{id}</button>
+</fieldset>
+
+<h3>Output</h3>
+<div id="out">Ready.</div>
+
+<script src="/static/app.js"></script>
