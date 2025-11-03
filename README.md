@@ -1,6 +1,7 @@
 FastAPI + PostgreSQL + Redis 会话登录 Demo
 
 FastAPI + SQLModel + Postgres + Redis Session (Cookie + CSRF)
+
 FastAPI + PostgreSQL + Redis セッション・デモ
 
 简介 (ZH)
@@ -19,6 +20,9 @@ CSRF：双提交（csrf Cookie + x-csrf-token 请求头）
 
 适合用于学习/面试作品/项目脚手架。
 
+
+
+
 Overview (EN)
 
 A minimal yet complete backend example featuring:
@@ -34,6 +38,11 @@ CSRF double-submit (csrf cookie + x-csrf-token header)
 Tiny front-end at /app (vanilla HTML+JS; auto adds x-csrf-token for write ops)
 
 Good for learning, interviews, and as a starter template.
+
+
+
+
+
 
 概要 (JP)
 
